@@ -1,0 +1,13 @@
+[project]
+name = "ia4"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "click==8.5.1",
+    "matplotlib==3.11.2",
+    "pandas==3.1.2",
+]
+
+[tool.uv]
+# `uv add` writes an exact version (==)
+add-bounds = "exact"

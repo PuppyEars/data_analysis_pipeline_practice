@@ -1,0 +1,15 @@
+# Adapted from docker-uv-renv by Daniel Chen (MIT License)
+# https://github.com/chendaniely/docker-uv-renv
+
+services:
+  # the service name: `docker compose run --rm ia4` uses it
+  ia4:
+    # the workflow in .github/workflows updates this tag when the image changes
+    image: skysheng7/dsci_522_dsci-workflows_ia4_template:sha-606a044
+    volumes:
+      # your repository folder, at /workspace in the container
+      - .:/workspace
+    working_dir: /workspace
+    # keep the terminal open and interactive (like docker run -it)
+    stdin_open: true
+    tty: true
